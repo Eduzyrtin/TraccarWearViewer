@@ -26,7 +26,7 @@ fun RefreshIntervalScreen(viewModel: ViewerViewModel, onEditValue: () -> Unit) {
     val interval by viewModel.refreshInterval.collectAsStateWithLifecycle()
     val listState = rememberTransformingLazyColumnState()
     ScreenScaffold(scrollState = listState) { contentPadding ->
-        TransformingLazyColumn(state = listState, contentPadding = contentPadding) {
+        TransformingLazyColumn(state = listState, contentPadding = contentPadding.roundSafe()) {
             item {
                 ListHeader { Text(stringResource(R.string.refresh_interval)) }
             }

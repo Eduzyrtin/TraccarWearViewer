@@ -49,7 +49,7 @@ fun SettingsScreen(
 
     val listState = rememberTransformingLazyColumnState()
     ScreenScaffold(scrollState = listState) { contentPadding ->
-        TransformingLazyColumn(state = listState, contentPadding = contentPadding) {
+        TransformingLazyColumn(state = listState, contentPadding = contentPadding.roundSafe()) {
             item {
                 ListHeader { Text(stringResource(R.string.settings)) }
             }

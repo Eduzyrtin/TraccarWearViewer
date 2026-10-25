@@ -35,7 +35,7 @@ fun DeviceScreen(viewModel: ViewerViewModel, deviceId: Long, onOpenAlerts: () ->
     val position = snapshot?.positionOf(deviceId)
     val listState = rememberTransformingLazyColumnState()
     ScreenScaffold(scrollState = listState) { contentPadding ->
-        TransformingLazyColumn(state = listState, contentPadding = contentPadding) {
+        TransformingLazyColumn(state = listState, contentPadding = contentPadding.roundSafe()) {
             if (device == null) {
                 item { Text(stringResource(R.string.device_not_found)) }
                 return@TransformingLazyColumn

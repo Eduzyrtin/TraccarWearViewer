@@ -23,6 +23,7 @@ import androidx.wear.compose.material3.Text
 import io.github.eduzyrtin.traccarwear.viewer.data.ViewerRepository
 import io.github.eduzyrtin.traccarwear.viewer.data.ViewerStore
 import io.github.eduzyrtin.traccarwear.viewer.ui.ViewerViewModel
+import io.github.eduzyrtin.traccarwear.viewer.ui.roundSafe
 import io.github.eduzyrtin.traccarwear.viewer.ui.parseTime
 import io.github.eduzyrtin.traccarwear.viewer.ui.statusLabel
 import io.github.eduzyrtin.traccarwear.viewer.ui.timeAgo
@@ -46,7 +47,7 @@ class TilePickerActivity : ComponentActivity() {
             MaterialTheme {
                 AppScaffold {
                     ScreenScaffold(scrollState = listState) { contentPadding ->
-                        TransformingLazyColumn(state = listState, contentPadding = contentPadding) {
+                        TransformingLazyColumn(state = listState, contentPadding = contentPadding.roundSafe()) {
                             item {
                                 ListHeader { Text(stringResource(R.string.tile_choose_device)) }
                             }

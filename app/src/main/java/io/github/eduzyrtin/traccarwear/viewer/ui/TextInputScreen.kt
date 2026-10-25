@@ -43,7 +43,7 @@ fun TextInputScreen(
     val state = rememberTextFieldState(initialValue)
     val listState = rememberTransformingLazyColumnState()
     ScreenScaffold(scrollState = listState) { contentPadding ->
-        TransformingLazyColumn(state = listState, contentPadding = contentPadding) {
+        TransformingLazyColumn(state = listState, contentPadding = contentPadding.roundSafe()) {
             item {
                 ListHeader { Text(title) }
             }

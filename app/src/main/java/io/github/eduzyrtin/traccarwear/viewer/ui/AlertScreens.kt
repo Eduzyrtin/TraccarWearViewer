@@ -31,7 +31,7 @@ fun AlertDevicesScreen(viewModel: ViewerViewModel, onOpenDevice: (Long) -> Unit)
     val devices = snapshot?.devices.orEmpty().sortedBy { it.name.lowercase() }
     val listState = rememberTransformingLazyColumnState()
     ScreenScaffold(scrollState = listState) { contentPadding ->
-        TransformingLazyColumn(state = listState, contentPadding = contentPadding) {
+        TransformingLazyColumn(state = listState, contentPadding = contentPadding.roundSafe()) {
             item {
                 ListHeader { Text(stringResource(R.string.alerts_by_device)) }
             }
@@ -75,7 +75,7 @@ fun DeviceAlertsScreen(viewModel: ViewerViewModel, deviceId: Long) {
     val types = EventType.available(ruleTypes)
     val listState = rememberTransformingLazyColumnState()
     ScreenScaffold(scrollState = listState) { contentPadding ->
-        TransformingLazyColumn(state = listState, contentPadding = contentPadding) {
+        TransformingLazyColumn(state = listState, contentPadding = contentPadding.roundSafe()) {
             item {
                 ListHeader { Text(device?.name ?: stringResource(R.string.device_not_found), maxLines = 2) }
             }

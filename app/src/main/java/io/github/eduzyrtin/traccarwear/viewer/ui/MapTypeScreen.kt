@@ -30,7 +30,7 @@ fun MapTypeScreen(viewModel: ViewerViewModel, onDone: () -> Unit) {
     val keys = snapshot?.mapKeys.orEmpty()
     val listState = rememberTransformingLazyColumnState()
     ScreenScaffold(scrollState = listState) { contentPadding ->
-        TransformingLazyColumn(state = listState, contentPadding = contentPadding) {
+        TransformingLazyColumn(state = listState, contentPadding = contentPadding.roundSafe()) {
             item {
                 ListHeader { Text(stringResource(R.string.map_type)) }
             }
