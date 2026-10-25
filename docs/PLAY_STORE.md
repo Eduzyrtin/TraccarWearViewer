@@ -30,6 +30,9 @@ Paquete `com.sanabria.traccarwearosviewer` · solo Wear OS · ficha en [`fastlan
 Primera con funciones nuevas desde la 0.1.0: intervalo de refresco libre (minutos, horas o días) y avisos por dispositivo y tipo de
 evento. Novedades en `changelogs/4.txt` (9 idiomas); la ficha (`full_description.txt`) ya no dice «cada 15 minutos».
 
+La 3 fue rechazada por «Watch shapes» (texto cortado en el borde de la pantalla redonda: el último elemento de Ajustes y de
+Iniciar sesión). La 4 añade `ui/RoundPadding.kt` (margen superior e inferior en todas las listas) y lo dice en el changelog.
+
 ## Versiones 2 (0.1.1) y 3 (0.1.2)
 
 La versión 1 (0.1.0) quedó como «sustituida por otra versión · sin publicar» tras el rechazo automático del primer envío y la
