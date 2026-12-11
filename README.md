@@ -155,6 +155,8 @@ The small text at the bottom of the map (for example "© LocationIQ © OpenStree
 - It stores a token (not your password) in its private storage, which is excluded from backups.
 - Alerts are fetched from your own server; nothing goes through third parties.
 
+- The full **[privacy policy](https://eduzyrtin.github.io/privacy/traccarwearviewer)** of this app, part of the Sanabria Apps policy.
+
 ## FAQ
 
 <details>

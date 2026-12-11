@@ -17,7 +17,7 @@ Paquete `com.sanabria.traccarwearosviewer` · solo Wear OS · ficha en [`fastlan
 
 ## Antes de publicar (lo que Play pedirá)
 
-- **Política de privacidad (URL)**: obligatoria. El README ya describe la privacidad; publica ese texto en una URL.
+- **Política de privacidad (URL)**: https://eduzyrtin.github.io/privacy/traccarwearviewer (repo público `Eduzyrtin/privacy`; se pone esta URL en Play Console).
 - **Seguridad de los datos**: recoge **correo y credenciales** solo para obtener un token (la contraseña no se guarda). Habla
   solo con el servidor del usuario y con el proveedor de mapas elegido. Sin analíticas ni terceros.
 - **Clasificación de contenido**, **público objetivo** (solo adultos), **anuncios** (ninguno) y factor de forma **Wear OS** al subir el AAB.
