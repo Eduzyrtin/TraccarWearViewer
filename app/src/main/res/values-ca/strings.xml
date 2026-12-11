@@ -107,4 +107,5 @@
     <string name="event_type_text_message">Missatge de text</string>
     <string name="event_type_driver_changed">Canvi de conductor</string>
     <string name="event_type_media">Multimèdia</string>
+    <string name="privacy_policy">Política de privadesa</string>
 </resources>

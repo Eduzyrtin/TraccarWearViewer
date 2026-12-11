@@ -112,4 +112,5 @@
     <string name="event_type_text_message">Text message</string>
     <string name="event_type_driver_changed">Driver changed</string>
     <string name="event_type_media">Media</string>
+    <string name="privacy_policy">Privacy policy</string>
 </resources>

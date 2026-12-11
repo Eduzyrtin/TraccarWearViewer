@@ -107,4 +107,5 @@
     <string name="event_type_text_message">Messaggio di testo</string>
     <string name="event_type_driver_changed">Cambio di conducente</string>
     <string name="event_type_media">Contenuti multimediali</string>
+    <string name="privacy_policy">Informativa sulla privacy</string>
 </resources>

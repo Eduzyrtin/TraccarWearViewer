@@ -107,4 +107,5 @@
     <string name="event_type_text_message">SMS</string>
     <string name="event_type_driver_changed">Changement de conducteur</string>
     <string name="event_type_media">Média</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
 </resources>

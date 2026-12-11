@@ -121,6 +121,15 @@ fun SettingsScreen(
                     },
                 )
             }
+            item {
+                Button(
+                    onClick = { openPrivacyPolicy(context) },
+                    colors = ButtonDefaults.filledTonalButtonColors(),
+                    modifier = Modifier.fillMaxWidth(),
+                    label = { Text(stringResource(R.string.privacy_policy)) },
+                    secondaryLabel = { Text(PRIVACY_POLICY_URL.removePrefix("https://"), maxLines = 3) },
+                )
+            }
         }
     }
 }
